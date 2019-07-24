@@ -19,6 +19,10 @@ Functional Goals!
 * Comments belong to a video (or profile with enough time)
 * Comments can be replied to other comments (create a 'thread')
 
-4. Likes . 
+4. Search Bar . 
+* Take them to an index(or show?) page of videos
+* Let them input text to query database
+* Have different filters and search methods?
+5. Likes . 
 
-5. Views . 
+6. Views . 
