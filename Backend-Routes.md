@@ -5,22 +5,22 @@
 ## **API Endpoints**
 
 * **Users**
-* * GET / single user's information
-* * POST / user signup
+* * GET /api/users/user_id ...single user's information
+* * POST /api/users ...user signup
 
 * **Session**
-* * POST / user log in
-* * DELETE / user log out
+* * POST /api/session ...user log in
+* * DELETE /api/session ...user log out
 
 * **Videos**
-* * GET / display video index
-* * GET (with id) / display single video
-* * POST / video upload
-* * DELETE / remove video
-* * PATCH / edit video
+* * GET /api/videos ...display video index
+* * GET (with id) /api/videos/video_id ...display single video
+* * POST /api/videos ...video upload
+* * DELETE /api/videos/video_id ...remove video
+* * PATCH /api/videos/video_id ...edit video
 
 * **Comments**
-* * GET / show single comment (other comments attached?)
-* * POST / create a comment
-* * DELETE / remove comment
-* * PATCH / edit comment
+* * GET /api/comments/comment_id ...show single comment (other comments attached?)
+* * POST /api/comments ...create a comment
+* * DELETE /api/comments/comment_id ...remove comment
+* * PATCH /api/comments/comment_id ...edit comment
